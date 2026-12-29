@@ -1,6 +1,6 @@
 #EXTM3U
-# CANALES: 1388
-# FUENTE: Pinovski hashes.m3u (393) + ezdakit/zukzeuk_listas (280) + Pinovski experimental (1168)
+# CANALES: 1385
+# FUENTE: Pinovski hashes.m3u (401) + ezdakit/zukzeuk_listas (275) + Pinovski experimental (1168)
 # URLs HLS para el motor Ace Stream local (127.0.0.1:6878).
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 1080p · Enlace 1 ⭐
 http://127.0.0.1:6878/ace/manifest.m3u8?id=dda5d2cace9bc4cb0918e62bc50d657d4a10496a
@@ -340,15 +340,17 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=54a4a28882d3cae1ca19de5d4b022ebea4035
 http://127.0.0.1:6878/ace/manifest.m3u8?id=4ce55db7e578ff52a6e526cf610e477464b8a99f
 #EXTINF:-1 tvg-id="beIN SPORTS HD 1 [TR]" group-title="FÚTBOL | INTERNACIONAL",⚽ beIN SPORTS HD 1 [TR] · Enlace adicional
 http://127.0.0.1:6878/ace/manifest.m3u8?id=118416583faa3fb4f03800173429b6b844b43a52
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 720p ** · Enlace 1
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · Enlace 1 ⭐
+http://127.0.0.1:6878/ace/manifest.m3u8?id=a0d5be039ed15c6212adc34c9258f3139efa22bb
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 720p ** · Enlace 2
 http://127.0.0.1:6878/ace/manifest.m3u8?id=81726596472933c3dfc9b3cd31fef7d0716c8ba4
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p ** · Enlace 2
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p ** · Enlace 3
 http://127.0.0.1:6878/ace/manifest.m3u8?id=e1e543b882178ea985f27285ec87c698d6553027
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p · Enlace 3
-http://127.0.0.1:6878/ace/manifest.m3u8?id=44ec6bd666d3e040b20aa38368767fdf6da66bdb
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p · Enlace 4
-http://127.0.0.1:6878/ace/manifest.m3u8?id=ceb3f44085baf9920961583ad01fe4a9f9cb3846
+http://127.0.0.1:6878/ace/manifest.m3u8?id=44ec6bd666d3e040b20aa38368767fdf6da66bdb
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p · Enlace 5
+http://127.0.0.1:6878/ace/manifest.m3u8?id=ceb3f44085baf9920961583ad01fe4a9f9cb3846
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p · Enlace 6
 http://127.0.0.1:6878/ace/manifest.m3u8?id=197bc4543a34b3667c4bd0ae5756fdd0b1c525f3
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 720p * · Enlace adicional 🆕 NEW
 http://127.0.0.1:6878/ace/manifest.m3u8?id=dd23f050bfa06aa868adbead83abbde73d1bc7b9
@@ -358,16 +360,24 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=8033aae52386138bac76bd7a16b8c1ab67bcd
 http://127.0.0.1:6878/ace/manifest.m3u8?id=f460b9c1b77222ac21b0e148f2b2c07791ce2d5d
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto · 1080p ** · Enlace adicional 2 🆕 NEW
 http://127.0.0.1:6878/ace/manifest.m3u8?id=e5b57c3919b1714f01cb6e5f1812d22aa87bae2b
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · Enlace 1 ⭐
+http://127.0.0.1:6878/ace/manifest.m3u8?id=aa9dff1aa53ad31d892559bd594c8d89aaadc8ba
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 720p * · Enlace 2 🆕 NEW
+http://127.0.0.1:6878/ace/manifest.m3u8?id=0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 1080p ** · Enlace adicional 🆕 NEW
+http://127.0.0.1:6878/ace/manifest.m3u8?id=5bcde9c87de5db0614a77281d6ed437de27a9018
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 720p * · Enlace adicional 🆕 NEW
+http://127.0.0.1:6878/ace/manifest.m3u8?id=09ee8afc1d9b468d3b470c682cfcacd58a95e273
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · Enlace 1 ⭐
+http://127.0.0.1:6878/ace/manifest.m3u8?id=5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · 720p * · Enlace 2
+http://127.0.0.1:6878/ace/manifest.m3u8?id=9a55697bb16e7b5352e7a82456e4e67a5690965e
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 3
+http://127.0.0.1:6878/ace/manifest.m3u8?id=e4cc41e787e3f44bb766520a3b4b64e2baa5977c
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto · 1080p · Enlace 1 ⭐
 http://127.0.0.1:6878/ace/manifest.m3u8?id=fa931cbc87dc9d66fdd30a9644e054b403960056
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto · 1080p * · Enlace 2
 http://127.0.0.1:6878/ace/manifest.m3u8?id=d9e468180fcd3dcd45141dc09f56ea21eb88912e
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 720p * · Enlace 1 🆕 NEW
-http://127.0.0.1:6878/ace/manifest.m3u8?id=0ddecad49d6b1d9546dd599514e9ccf9deb95bf7
-#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · 720p * · Enlace 1
-http://127.0.0.1:6878/ace/manifest.m3u8?id=9a55697bb16e7b5352e7a82456e4e67a5690965e
-#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 3 · 1080p ** · Enlace 2
-http://127.0.0.1:6878/ace/manifest.m3u8?id=e4cc41e787e3f44bb766520a3b4b64e2baa5977c
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 2 · 1080p * · Enlace 1
 http://127.0.0.1:6878/ace/manifest.m3u8?id=dce8628942410de57606a6849ab6be46de3f9458
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 2 · 1080p ** · Enlace 2
@@ -392,10 +402,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=53c92aafb0dabf38c55b6f3d816f5f10a1977
 http://127.0.0.1:6878/ace/manifest.m3u8?id=e72d03fb9694164317260f684470be9ab781ed95
 #EXTINF:-1 group-title="DEPORTES | BALONCESTO",🏀 Мир Баскетбола [RU] · Enlace adicional
 http://127.0.0.1:6878/ace/manifest.m3u8?id=c4acde347445b0a07a9e8695b4254bee2b2df570
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 1080p ** · Enlace adicional 🆕 NEW
-http://127.0.0.1:6878/ace/manifest.m3u8?id=5bcde9c87de5db0614a77281d6ed437de27a9018
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DEPORTES | BALONCESTO",🏀 DAZN Baloncesto 2 · 720p * · Enlace adicional 🆕 NEW
-http://127.0.0.1:6878/ace/manifest.m3u8?id=09ee8afc1d9b468d3b470c682cfcacd58a95e273
 #EXTINF:-1 tvg-id="NBA ESPN" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/ESPN.png" group-title="DEPORTES | BALONCESTO",🏀 NBA ESPN · 720p * · Enlace adicional 🆕 NEW
 http://127.0.0.1:6878/ace/manifest.m3u8?id=cb5a1f48efe2c30db178955bdc2fddf89d547ab4
 #EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 NBA League Pass · 1080p * · Enlace adicional 1 🆕 NEW
@@ -450,6 +456,12 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=ed56c29a9e2d373d6adb0d71456d8bd72506c
 http://127.0.0.1:6878/ace/manifest.m3u8?id=00962019be1f34c24f29c9d1a7ec5c8241d2c4bd
 #EXTINF:-1 group-title="DEPORTES | GOLF",⛳ M. Golf HD · Enlace adicional
 http://127.0.0.1:6878/ace/manifest.m3u8?id=872608e734992db636eb79426802cd08f4029afb
+#EXTINF:-1 tvg-id="Sky Darts" group-title="DEPORTES | INTERNACIONAL",🎯 Sky Darts · 1080p * · Enlace 2
+http://127.0.0.1:6878/ace/manifest.m3u8?id=fcf6ee42726b8daa1d9de91a399ab841b75e5a72
+#EXTINF:-1 tvg-id="Sport1 DE" group-title="DEPORTES | INTERNACIONAL",🏆 Sport1 DE · Enlace adicional
+http://127.0.0.1:6878/ace/manifest.m3u8?id=1950633a3723cb52b17c764125decc04445bd5ff
+#EXTINF:-1 tvg-id="Canal+ Sport 5 PL" group-title="DEPORTES | INTERNACIONAL",🏆 CANAL+ Sport 5 PL · Enlace adicional
+http://127.0.0.1:6878/ace/manifest.m3u8?id=5f595b1bbade5e7c915d99f90645f4c30d4ba540
 #EXTINF:-1 tvg-id="beIN Sports TR" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/beIN%20SPORTS%201.png" group-title="DEPORTES | INTERNACIONAL",🏆 beIN Sports TR · 720p * · Enlace 1
 http://127.0.0.1:6878/ace/manifest.m3u8?id=9bf4dabef22c116aa3e23536aabae6ad8f46a16a
 #EXTINF:-1 tvg-id="SPORT TV 3" tvg-logo="https://brandlogos.net/wp-content/uploads/2023/12/sport_tv1-logo_brandlogos.net_k6b5q-512x512.png" group-title="DEPORTES | INTERNACIONAL",🏆 SPORT TV 3 · 720p ** · Enlace 1
@@ -554,6 +566,8 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=92f8939c7bff6bcb7e6da39379bb3d7a6a766
 http://127.0.0.1:6878/ace/manifest.m3u8?id=fc9f1f580da8f641a5991d44b399982a3a069f69
 #EXTINF:-1 tvg-id="Sky Sport 1 HD [DE]" group-title="DEPORTES | INTERNACIONAL",Sky Sport 1 HD [DE] · Enlace adicional
 http://127.0.0.1:6878/ace/manifest.m3u8?id=7c12288663069a12aff58f3f62e8ea47ab78c65d
+#EXTINF:-1 tvg-id="Sky Darts" group-title="DEPORTES | INTERNACIONAL",🏆 Sky Darts · Enlace adicional
+http://127.0.0.1:6878/ace/manifest.m3u8?id=52fe6fd8dc7046432aea1e85353a2fb0096d0b6d
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR",🏆 M+ Deportes · 720p * · Enlace 1
 http://127.0.0.1:6878/ace/manifest.m3u8?id=41446170bcb67823481f395a55ac89eab981660a
 #EXTINF:-1 tvg-id="M+ Deportes" tvg-logo="https://i.ibb.co/CV4CLjz/deportes.png" group-title="DEPORTES | MOVISTAR",🏆 M+ Deportes · 720p ** · Enlace 2
@@ -778,8 +792,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=0e613c359c67ddd7c0f7d6642729c29ee0380
 http://127.0.0.1:6878/ace/manifest.m3u8?id=3484a8e34b537369be31cf353106616bc50fa51d
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN BALONCESTO 3 ** (FHD) (E-524)" group-title="BALONCESTO",DAZN BALONCESTO 3 ** (FHD) (E-524)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=5243c12cf5b52287be5b1e95625f41bca63b4880
-#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ BALONCESTO ** (HD) (E-db1)" group-title="BALONCESTO",M+ BALONCESTO ** (HD) (E-db1)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=db18ae0e736a797ecde1332ed19bf27d801fe88c
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ BALONCESTO * (FHD) (E-709)" group-title="BALONCESTO",M+ BALONCESTO * (FHD) (E-709)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=7095f2f167be706c8757d911f6d51eaa28555604
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-name="M+ BALONCESTO ** (FHD) (E-8c3)" group-title="BALONCESTO",M+ BALONCESTO ** (FHD) (E-8c3)
@@ -828,20 +840,18 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=b728f9b88b69c1893b070b3659d4901254ef3
 http://127.0.0.1:6878/ace/manifest.m3u8?id=305030812977897bc979f25d2a08d715efe8067d
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="DAZN LALIGA ** (FHD) (E-67f)" group-title="LA LIGA",DAZN LALIGA ** (FHD) (E-67f)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=67f218e32575ac51a38dc2692762c1cfc715d605
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="DAZN LALIGA ** (FHD) (E-4b8)" group-title="LA LIGA",DAZN LALIGA ** (FHD) (E-4b8)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=4b832a167a287f556af804cd7d0f8ebd7d4cd78c
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-name="DAZN LALIGA ** (FHD) (E-5b2)" group-title="LA LIGA",DAZN LALIGA ** (FHD) (E-5b2)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=5b2a5ede1ace7f0cec7a50bbb19981856ec4964b
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA * (HD) (E-55d)" group-title="LA LIGA",M+ LALIGA * (HD) (E-55d)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=55d02b3940db68dd135a7b1a054b509ef3858d2c
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA * (FHD) (E-1e1)" group-title="LA LIGA",M+ LALIGA * (FHD) (E-1e1)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=1e1e7dbb0bef4d470f81f748cee7bfbd1a09c8ce
+#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA ** (FHD) (E-b8d)" group-title="LA LIGA",M+ LALIGA ** (FHD) (E-b8d)
+http://127.0.0.1:6878/ace/manifest.m3u8?id=b8db6df917cadb103ae94482ebd50ca4fe089ceb
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA ** (FHD) (E-c0e)" group-title="LA LIGA",M+ LALIGA ** (FHD) (E-c0e)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=c0ec3c3c12ede3696730ddf385adc4bbb673b3cd
 #EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA ** (FHD) (E-ddd)" group-title="LA LIGA",M+ LALIGA ** (FHD) (E-ddd)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=ddd884f86c37903653289331408e3d7dd0651ebc
-#EXTINF:-1 tvg-id="M+ LaLiga HD" tvg-name="M+ LALIGA ** (FHD) (E-b8d)" group-title="LA LIGA",M+ LALIGA ** (FHD) (E-b8d)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=b8db6df917cadb103ae94482ebd50ca4fe089ceb
 #EXTINF:-1 tvg-id="M+ LaLiga 4" tvg-name="M+ LALIGA 4 ** (HD) (E-0f8)" group-title="LA LIGA",M+ LALIGA 4 ** (HD) (E-0f8)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=0f8bcaa894b356af3668185c53c2f51b7c17d61f
 #EXTINF:-1 tvg-id="M+ LALIGA 5" tvg-name="M+ LALIGA 5 ** (FHD) (E-5ad)" group-title="LA LIGA",M+ LALIGA 5 ** (FHD) (E-5ad)
@@ -854,8 +864,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=5da2bc44e27d9307ec11a4cdcb0d7b8681ac3
 http://127.0.0.1:6878/ace/manifest.m3u8?id=08cb91af5076771a4bc1126bba5bcfef04c1c9b7
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES ** (FHD) (E-fad)" group-title="LIGA DE CAMPEONES",M+ LIGA DE CAMPEONES ** (FHD) (E-fad)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=fad19174c806c74faadd16a737c8d9a07c2fde69
-#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-name="M+ LIGA DE CAMPEONES ** (FHD) (E-4e9)" group-title="LIGA DE CAMPEONES",M+ LIGA DE CAMPEONES ** (FHD) (E-4e9)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=4e99b2c3089ed7d8ad2009e5960dcd26e3ddffc0
 #EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="M+ DEPORTES * (HD) (E-bb3)" group-title="MOVISTAR DEPORTES",M+ DEPORTES * (HD) (E-bb3)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=bb3e741aabbff89d7742f85c11630bef23a0c39d
 #EXTINF:-1 tvg-id="M+ Deportes HD" tvg-name="M+ DEPORTES ** (HD) (E-8a8)" group-title="MOVISTAR DEPORTES",M+ DEPORTES ** (HD) (E-8a8)
@@ -884,20 +892,16 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=4ba0f2df9f0d26bc52be38e5f1540a9bddc6a
 http://127.0.0.1:6878/ace/manifest.m3u8?id=54f9015cc268e0b53697671827c34a505e2ea18e
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-name="M+ VAMOS ** (FHD) (E-258)" group-title="MOVISTAR DEPORTES",M+ VAMOS ** (FHD) (E-258)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=2581f3f3b816d967ea8ca7970a9e8f2cbe55ca2b
-#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ VAMOS 2 * (HD) (E-9e9)" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 * (HD) (E-9e9)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=9e944e87930cd5b7aa9f585f82658e83ec5e27b8
-#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ VAMOS 2 ** (FHD) (E-3f8)" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 ** (FHD) (E-3f8)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=3f8f83bcf2a76be7f67a30b16307f0c7a6b15117
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ VAMOS 2 ** (FHD) (E-dc5)" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 ** (FHD) (E-dc5)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=dc524be636a9c7c03dfe2ba0570191a72caf0b90
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-name="M+ VAMOS 2 ** (FHD) (E-3f8)" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 ** (FHD) (E-3f8)
+http://127.0.0.1:6878/ace/manifest.m3u8?id=3f8f83bcf2a76be7f67a30b16307f0c7a6b15117
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-name="M+ VAMOS 3 * (HD) (E-54f)" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 * (HD) (E-54f)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=54f2b31cd1190b505e14bde2d2bb4995b2630530
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-name="M+ VAMOS 3 ** (HD) (E-c3c)" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 ** (HD) (E-c3c)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=c3c081a27fc1c88bb4e61094bd588ec3fee744f2
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-name="M+ VAMOS 3 ** (FHD) (E-361)" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 ** (FHD) (E-361)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=36193c35f8b8e6a14476ed262fd4142780aa78e8
-#EXTINF:-1 tvg-id="UK SKY SKY Darts" tvg-name="UK SKY SKY DARTS * (FHD) (E-f1b)" group-title="DARDOS",UK SKY SKY DARTS * (FHD) (E-f1b)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=f1b3eb79956f81323bc091c4dc94637e9f385c97
 #EXTINF:-1 tvg-id="Esport 3" tvg-name="ESPORT3 * (HD) (E-c40)" group-title="DEPORTES",ESPORT3 * (HD) (E-c40)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=c406d977e68bd9f1050fc11151557eb94ff1b04b
 #EXTINF:-1 tvg-id="Esport 3" tvg-name="ESPORT3 ** (HD) (E-7e5)" group-title="DEPORTES",ESPORT3 ** (HD) (E-7e5)
@@ -978,12 +982,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=79c9dbec46dfa7de3acea6e5e05118e17dc0f
 http://127.0.0.1:6878/ace/manifest.m3u8?id=af98c733ac41e4bbc7f0be03cfe372e540bdc641
 #EXTINF:-1 tvg-id="Primera Federación" tvg-name="PRIMERA FEDERACIÓN (I-6ad)" group-title="RFEF TV",PRIMERA FEDERACIÓN (I-6ad)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=6adb885bc4b91164c17bcf99375b68c41abe6ac1
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-name="DAZN BALONCESTO (I-a0d)" group-title="BALONCESTO",DAZN BALONCESTO (I-a0d)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=a0d5be039ed15c6212adc34c9258f3139efa22bb
-#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-name="DAZN BALONCESTO 2 (I-aa9)" group-title="BALONCESTO",DAZN BALONCESTO 2 (I-aa9)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=aa9dff1aa53ad31d892559bd594c8d89aaadc8ba
-#EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-name="DAZN BALONCESTO 3 (I-5e3)" group-title="BALONCESTO",DAZN BALONCESTO 3 (I-5e3)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=5e3c3a2c9e16e04a4ef26a1aad509e709d73c9c1
 #EXTINF:-1 tvg-id="Eurosport 1 · Alemania" tvg-name="EUROSPORT 1 · ALEMANIA (I-b8c)" group-title="INTERNACIONAL",EUROSPORT 1 · ALEMANIA (I-b8c)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=b8cad4710b1c3b2b84a82c1ece40c08517b8f766
 #EXTINF:-1 tvg-id="Eurosport 2 · Alemania" tvg-name="EUROSPORT 2 · ALEMANIA (I-ac6)" group-title="INTERNACIONAL",EUROSPORT 2 · ALEMANIA (I-ac6)
@@ -996,8 +994,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=38d8789a448dd0eaf99e0274b555974e4e8f3
 http://127.0.0.1:6878/ace/manifest.m3u8?id=07cab7f4a1a4ecc0ed35bea52346f1b79b1016a8
 #EXTINF:-1 tvg-id="SportDigital · Alemania" tvg-name="SPORTDIGITAL · ALEMANIA (I-5e9)" group-title="INTERNACIONAL",SPORTDIGITAL · ALEMANIA (I-5e9)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 tvg-id="Sport1 · Alemania" tvg-name="SPORT1 · ALEMANIA (I-195)" group-title="INTERNACIONAL",SPORT1 · ALEMANIA (I-195)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=1950633a3723cb52b17c764125decc04445bd5ff
 #EXTINF:-1 tvg-id="Sport1+ · Alemania" tvg-name="SPORT1+ · ALEMANIA (I-e61)" group-title="INTERNACIONAL",SPORT1+ · ALEMANIA (I-e61)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=e61b6538df35e5016635dfa2b3073f5b82ee4c2b
 #EXTINF:-1 tvg-id="Motorvision TV · Alemania" tvg-name="MOTORVISION TV · ALEMANIA (I-acd)" group-title="INTERNACIONAL",MOTORVISION TV · ALEMANIA (I-acd)
@@ -1128,8 +1124,6 @@ http://127.0.0.1:6878/ace/manifest.m3u8?id=04448c3ca0b7518819491e468adbabc8a2551
 http://127.0.0.1:6878/ace/manifest.m3u8?id=8ef4e74336a0114d6def70de9d15cc4817d2f350
 #EXTINF:-1 tvg-id="Golf Channel · Polonia" tvg-name="GOLF CHANNEL · POLONIA (I-d4a)" group-title="INTERNACIONAL",GOLF CHANNEL · POLONIA (I-d4a)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=d4acffe8f08b7728d3b489ab5ca37398a5636689
-#EXTINF:-1 tvg-id="nSport+ · Polonia" tvg-name="NSPORT+ · POLONIA (I-5f5)" group-title="INTERNACIONAL",NSPORT+ · POLONIA (I-5f5)
-http://127.0.0.1:6878/ace/manifest.m3u8?id=5f595b1bbade5e7c915d99f90645f4c30d4ba540
 #EXTINF:-1 tvg-id="FightBox · Polonia" tvg-name="FIGHTBOX · POLONIA (I-d9e)" group-title="INTERNACIONAL",FIGHTBOX · POLONIA (I-d9e)
 http://127.0.0.1:6878/ace/manifest.m3u8?id=d9e5e213121f3ea7fbcb216b48c306cd935b017a
 #EXTINF:-1 tvg-id="Fightklub · Polonia" tvg-name="FIGHTKLUB · POLONIA (I-b73)" group-title="INTERNACIONAL",FIGHTKLUB · POLONIA (I-b73)
