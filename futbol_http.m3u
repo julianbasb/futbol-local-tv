@@ -1,0 +1,45 @@
+#EXTM3U
+# CANALES: 21
+# FUENTE: Pinovski hashes-beta.m3u
+#EXTINF:-1 tvg-logo="https://fotografias-mega.atresmedia.com/clipping/cmsimages01/2022/07/06/F8E798E8-EDE7-413A-9D2E-AA779E299B2E/mega_27.jpg" group-title= "TDT" tvg-id="Mega - 720", Mega HD
+http://46.21.250.55:8080/jorge/jorge/93241
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/torostv.png" group-title="TDT" tvg-id="Toros", Toros
+http://tv.onplas.xyz:39001/elwepaman/CphvdYcr8A/117206
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/76/La_1_HD_TVE.png" group-title="TDT" tvg-id="La 1 HD", La 1 HD
+https://ztnr.rtve.es/ztnr/1688877.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Logo_Canal_24_horas.svg/1200px-Logo_Canal_24_horas.svg.png" group-title="TDT" tvg-id="24h HD", 24h HD
+https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://www.google.com/search?q=la+2&rlz=1C1ONGR_esES1025ES1025&sxsrf=ALiCzsbZqPBcTcpjnwOtfkEmtP_KR8v28A:1664810200851&source=lnms&tbm=isch&sa=X&ved=2ahUKEwj7mo-lrcT6AhWH04UKHRoCAvgQ_AUoA3oECAIQBQ&biw=1920&bih=937&dpr=1# imgrc=NUWkZyLoy8R5DM" group-title="TDT" tvg-id="La 2", La 2
+https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
+#EXTINF:-1 tvg-logo="https://imagenes.atresplayer.com/atp/clipping/cmsimages02/2018/02/22/6339206B-7A24-4601-B30D-501750FDFF7B//720x540.jpg" grupo-titulo ="TDT" tvg-id="Antena 3 HD", Antena 3 HD
+http://likmodguot.site:2082/rocky21rocky21/rocky21hbfaufb/178039
+#EXTINF:-1 tvg-logo="https://graffica.info/wp-content/uploads/2016/04/lasexta_nuevologo_1-1200x927.jpg" group-title="TDT" tvg-id="Sexta HD", LA SEXTA HD
+http://likmodguot.site:2082/rocky21rocky21/rocky21hbfaufb/178047
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones ( Opción 2)", M+ Liga De Campeones
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40631
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc2.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 2 (Opción 2)", M+ Liga De Campeones 2
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40647
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc3.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 3 (Opción 2)", M+ Liga De Campeones 3
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40646
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc4.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 4 (Opción 2)", M+ Liga De Campeones 4
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40645
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc5.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 5 (Opción 2)", M+ Liga De Campeones 5
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40644
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc6.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 6 (Opción 2)", M+ Liga De Campeones 6
+http://99ab99.com:80/Veranew2701/TUzhu79ux9/40643
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc7.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 7 (Opción 2)", M+ Liga De Campeones 7
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/127872
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc8.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 8 (Opción 2)", M+ Liga De Campeones 8
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/127873
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc9.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 9 (Opción 2)", M+ Liga De Campeones 9
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/169499
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc10.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 10 (Opción 2)", M+ Liga De Campeones 10
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/169500
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc11.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 11 (Opción 2)", M+ Liga De Campeones 11
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/169501
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc12.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 12 (Opción 2)", M+ Liga De Campeones 12
+http://iptvclub.live:25461/HDuKtDundvsnEZP/9jbryBZTcofehAV/169502
+#EXTINF:-1 tvg-logo="https://nowsat.info/wp-content/uploads/Movistar-La-Liga.png" group-title="LIGA" tvg-id="M.Liga 4K", M+ LaLigaTV
+http://62.182.83.91:80/AhmetBerlin6565/x8JsqyEHQurwrgdzd59/13975
+#EXTINF:-1 tvg-logo="https://www.mundoplus.tv/wiki/_media/logos/mlc.png" group-title="LIGA DE CAMPEONES" tvg-id="M.Liga De Campeones 4K ", M+ Liga De Campeones
+http://dalmanve.bio:2082/rocky21/UJPrMzh6kSGw/151714
