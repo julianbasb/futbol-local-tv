@@ -1,6 +1,6 @@
 #EXTM3U
-# CANALES: 574
-# FUENTE: Pinovski hashes.m3u (401) + ezdakit/zukzeuk_listas (275)
+# CANALES: 575
+# FUENTE: Pinovski hashes.m3u (405) + ezdakit/zukzeuk_listas (275)
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 1080p · Enlace 1 ⭐
 acestream://dda5d2cace9bc4cb0918e62bc50d657d4a10496a
 #EXTINF:-1 tvg-id="DAZN LaLiga 1" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="FÚTBOL | LALIGA",⚽ DAZN LaLiga 1 · 1080p · Enlace 2
@@ -389,6 +389,12 @@ acestream://6d493da11517de648f00646c3040d1c8fce91f4a
 acestream://d2b46901e81e835371df1e07c1cc15699b46ed52
 #EXTINF:-1 tvg-id="M_Baloncesto_4_1080p_" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 4 · 1080p ** · Enlace 2
 acestream://a480728284f91ea3dc2a0b710f40b0e42a44dc43
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 5 · Enlace 1
+acestream://d846180d0f999ca2bb44986d97574a50cebe90e6
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 5 · Enlace 2 ⭐
+acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30
+#EXTINF:-1 group-title="DEPORTES | BALONCESTO",🏀 M+ Baloncesto 5 · Enlace 3
+acestream://2035b897d5f6b7d9a1ba87f307f1d0cd8673f16b
 #EXTINF:-1 tvg-id="NBA ESPN" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/ESPN.png" group-title="DEPORTES | BALONCESTO",🏀 NBA ESPN · 720p * · Enlace 1
 acestream://c50472a723a9c8412dc51fc6ae2761e113014b00
 #EXTINF:-1 tvg-id="NBA League Pass" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/default.png" group-title="DEPORTES | BALONCESTO",🏀 NBA League Pass · 1080p * · Enlace 1
@@ -807,10 +813,6 @@ acestream://3af2d9484bbcc374a034701daab100461845f280
 acestream://8fcfbf6d42c412fb6220277a30b500189fb6bfa2
 #EXTINF:-1 tvg-id="M+ Baloncesto 4" tvg-name="M+ BALONCESTO 4 ** (FHD) (E-91a)" group-title="BALONCESTO",M+ BALONCESTO 4 ** (FHD) (E-91a)
 acestream://91a461d60cb96490ef6267a7ce4e13a8b28c75af
-#EXTINF:-1 tvg-id="M+ Baloncesto 5" tvg-name="M+ BALONCESTO 5 * (FHD) (E-c79)" group-title="BALONCESTO",M+ BALONCESTO 5 * (FHD) (E-c79)
-acestream://c79d5de9b633a9a8625cb3730743a224bba6fe30
-#EXTINF:-1 tvg-id="M+ Baloncesto 5" tvg-name="M+ BALONCESTO 5 ** (FHD) (E-d84)" group-title="BALONCESTO",M+ BALONCESTO 5 ** (FHD) (E-d84)
-acestream://d846180d0f999ca2bb44986d97574a50cebe90e6
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="DAZN 1 * (HD) (E-af8)" group-title="DAZN",DAZN 1 * (HD) (E-af8)
 acestream://af85c801f14e814d30a6449c591edb489329ce9d
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-name="DAZN 1 * (FHD) (E-6de)" group-title="DAZN",DAZN 1 * (FHD) (E-6de)
